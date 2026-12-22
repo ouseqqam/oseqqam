@@ -125,10 +125,17 @@ export function Hero({ hero, rtl }: { hero: Content["hero"]; rtl: boolean }) {
             >
               {hero.secondaryCta}
             </a>
+            <a
+              href={hero.cv.href}
+              download
+              className="hero-cta self-center px-3 py-3.5 font-medium text-chalk underline decoration-lamp/60 underline-offset-8 transition-colors hover:decoration-lamp"
+            >
+              {hero.cv.label}
+            </a>
           </div>
         </div>
 
-        <div className="hero-hint absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-3 text-sm text-chalk-dim">
+        <div className="hero-hint absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center lg:translate-x-0 ltr:lg:right-14 ltr:lg:left-auto rtl:lg:left-14 gap-3 text-sm text-chalk-dim">
           <span>{hero.scrollHint}</span>
           <span className="hero-hint-line block h-10 w-px bg-chalk/60" />
         </div>

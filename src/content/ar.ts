@@ -54,6 +54,7 @@ export const ar: Content = {
       "مهندس برمجيات متكامل. أستاذ سابق للمعلوميات بالإعدادي. أعلّم الآلات الآن، وأتابع الماستر في الذكاء الاصطناعي بالمدرسة الوطنية العليا للمعلوميات وتحليل النظم.",
     primaryCta: "ابدأ الدرس",
     secondaryCta: "ساعات المكتب",
+    cv: { label: "تحميل السيرة الذاتية", href: "/cv/Oussama-Seqqam-CV-FR.pdf" },
     scrollHint: "مرّر للدخول إلى المدرّج",
     boardLines: ["تعلّم ← ابنِ ← علّم", "f(فكرة) = منتج", "الدرس 01"],
   },
@@ -712,6 +713,10 @@ export const ar: Content = {
     text: "منفتح على وظائف بدوام كامل في المغرب أو عن بُعد، وعلى مشاريع حرة مثيرة. اترك رسالة وسأرد خلال يوم أو يومين.",
     email: "oussama.seqqam@outlook.com",
     linkedin: "https://www.linkedin.com/in/oussama-seqqam/",
+    cvs: [
+      { label: "بالفرنسية", href: "/cv/Oussama-Seqqam-CV-FR.pdf" },
+      { label: "بالإنجليزية", href: "/cv/Oussama-Seqqam-CV-EN.pdf" },
+    ],
     location: "الدار البيضاء، المغرب",
     languages: "العربية · الفرنسية · الإنجليزية",
     form: {

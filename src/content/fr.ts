@@ -54,6 +54,7 @@ export const fr: Content = {
       "Ingénieur full-stack. Ancien professeur d'informatique au collège. J'enseigne désormais aux machines, en master d'IA à l'ENSIAS.",
     primaryCta: "Commencer le cours",
     secondaryCta: "Permanence",
+    cv: { label: "Télécharger mon CV", href: "/cv/Oussama-Seqqam-CV-FR.pdf" },
     scrollHint: "Faites défiler pour entrer dans l'amphi",
     boardLines: ["apprendre → construire → enseigner", "f(idée) = produit", "Cours 01"],
   },
@@ -712,6 +713,10 @@ export const fr: Content = {
     text: "Ouvert aux postes à temps plein au Maroc ou à distance, et aux missions freelance intéressantes. Laissez un mot, je réponds sous un ou deux jours.",
     email: "oussama.seqqam@outlook.com",
     linkedin: "https://www.linkedin.com/in/oussama-seqqam/",
+    cvs: [
+      { label: "Français", href: "/cv/Oussama-Seqqam-CV-FR.pdf" },
+      { label: "Anglais", href: "/cv/Oussama-Seqqam-CV-EN.pdf" },
+    ],
     location: "Casablanca, Maroc",
     languages: "Arabe · Français · Anglais",
     form: {

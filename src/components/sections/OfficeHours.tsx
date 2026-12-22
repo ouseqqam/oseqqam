@@ -76,6 +76,16 @@ export function OfficeHours({ office, footer }: { office: Content["office"]; foo
                 </a>
               </dd>
             </div>
+            <div>
+              <dt className="kicker">CV (PDF)</dt>
+              <dd className="mt-1 flex flex-wrap gap-x-8 gap-y-2">
+                {office.cvs.map((cv) => (
+                  <a key={cv.href} href={cv.href} download className="chalk-text text-2xl underline sm:text-3xl decoration-lamp/50 underline-offset-8 hover:decoration-lamp">
+                    {cv.label}
+                  </a>
+                ))}
+              </dd>
+            </div>
             <div className="flex flex-wrap gap-x-10 gap-y-2 pt-2 text-chalk-dim">
               <dd>{office.location}</dd>
               <dd>{office.languages}</dd>

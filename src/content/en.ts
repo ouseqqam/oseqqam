@@ -54,6 +54,7 @@ export const en: Content = {
       "Full-stack engineer. Former middle-school computing teacher. Now teaching machines, with a master's in AI at ENSIAS.",
     primaryCta: "Start the course",
     secondaryCta: "Office hours",
+    cv: { label: "Download my CV", href: "/cv/Oussama-Seqqam-CV-EN.pdf" },
     scrollHint: "Scroll to enter the lecture hall",
     boardLines: ["learn → build → teach", "f(idea) = product", "Lecture 01"],
   },
@@ -746,6 +747,10 @@ export const en: Content = {
     text: "Open to full-time roles in Morocco or remote, and to interesting freelance work. Leave a note and I'll answer within a day or two.",
     email: "oussama.seqqam@outlook.com",
     linkedin: "https://www.linkedin.com/in/oussama-seqqam/",
+    cvs: [
+      { label: "English", href: "/cv/Oussama-Seqqam-CV-EN.pdf" },
+      { label: "French", href: "/cv/Oussama-Seqqam-CV-FR.pdf" },
+    ],
     location: "Casablanca, Morocco",
     languages: "Arabic · French · English",
     form: {

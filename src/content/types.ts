@@ -52,6 +52,8 @@ export type Content = {
     tagline: string;
     primaryCta: string;
     secondaryCta: string;
+    /** The CV in the language of the page; Arabic readers get the French one. */
+    cv: { label: string; href: string };
     scrollHint: string;
     boardLines: string[];
   };
@@ -136,6 +138,7 @@ export type Content = {
     text: string;
     email: string;
     linkedin: string;
+    cvs: { label: string; href: string }[];
     location: string;
     languages: string;
     form: {
